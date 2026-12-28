@@ -48,6 +48,7 @@
 | [<img src="https://github.com/octalmage/Ninja-Browser/blob/master/logo@2x.png?raw=true" height=30 align=center /> Ninja](#-ninja)                                                |
 | [<img src="https://raw.githubusercontent.com/YSamed/yalqen/main/apps/browser/resources/icon-512.png" height=30 align=center /> Yalqen](#-yalqen)                                       |
 | [<img src="https://raw.githubusercontent.com/lompendans/drift/main/icon-180.png" height=30 align=center /> Drift](#-drift)                                                       |
+| [<img src="https://raw.githubusercontent.com/voyager-browser/voyager/refs/heads/master/build/icon.svg" height=30 aligh=center /> Voyager](#-voyager)
 | [Contributors](#contributors)                                                                                                                                                    |
 | [Contributing](#contributing)                                                                                                                                                    |
 | [LICENSE](#license)                                                                                                                                                              |
@@ -500,6 +501,17 @@ A calm, fast, open-source browser for Windows and Linux. Tabs down the side, a b
 - For accessing tunnels
 
 -->
+
+## [<img src="https://raw.githubusercontent.com/voyager-browser/voyager/refs/heads/master/build/icon.svg" height=30 aligh=center /> Voyager](https://github.com/voyager-browser/voyager)
+
+A modern, lightweight, fast, and open-source browser for Windows, macOS, and Linux.
+
+### Features:
+
+- Vertical tabs
+- Built-in ad and tracker blocking using a DNS blocklist
+- Auto-updates (and regular updates!)
+- Incognito mode
 
 ## Contributors
 
